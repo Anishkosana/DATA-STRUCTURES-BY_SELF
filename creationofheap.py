@@ -20,7 +20,8 @@ class HeapOperations:
                
 arr=[20,14,9,8,21,6,5]
 heapobject=HeapOperations()
-heapobject.build_heap(arr) 
+heapobject.build_heap(arr)
+heapobject.insert(heap,12) 
 print(heap)      
        
        
